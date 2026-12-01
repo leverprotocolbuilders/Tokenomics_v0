@@ -4,6 +4,6 @@
 
 # v0
 
-Coming soon
+Treasury: https://app.squads.so/squads/GQBAJQ9X5bWEQ2YbTdkajj4NZqZDJWACdunrCvQbiUxe/treasury/GQBAJQ9X5bWEQ2YbTdkajj4NZqZDJWACdunrCvQbiUxe
 
 </div>
